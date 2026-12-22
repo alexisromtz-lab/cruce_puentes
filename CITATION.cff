@@ -18,10 +18,12 @@ authors:
   - family-names: "Roman"
     given-names: "Alexis"
     orcid: "https://orcid.org/0009-0001-9116-075X"
-version: 1.0.0
+version: 1.0.1
 date-released: "2026-12-22"
 license: GPL-3.0-or-later
 url: "https://github.com/alexisromtz-lab/cruce_puentes"
+repository-code: "https://github.com/alexisromtz-lab/cruce_puentes"
+doi: 10.5281/zenodo.25540890
 keywords:
   - exact arithmetic
   - Smith normal form

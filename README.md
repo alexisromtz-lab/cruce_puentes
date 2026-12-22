@@ -6,12 +6,13 @@ racional con filas primitivas y par áureo 600/120 en `Z[phi]`.
 
 - Autor: Alexis Roman, ORCID
   [0009-0001-9116-075X](https://orcid.org/0009-0001-9116-075X).
-- Versión: `1.0.0` (2026-12-22).
+- Versión: `1.0.1` (2026-12-22; mismo contenido que `1.0.0` con DOI Zenodo).
 - Origen: extracción limpia de `scratchpad/cruce_puentes/` del repositorio
   `sintesis-corpus-b2b` (corte técnico `c4c5431` y acta `1562708`; ver
   `ACTA_PRIORIDAD.md`).
-- Estado: publicado en GitHub; DOI Zenodo pendiente de activar la integración
-  GitHub–Zenodo (ver «DOI»).
+- Estado: publicado en GitHub y Zenodo; DOI
+  [10.5281/zenodo.25540890](https://doi.org/10.5281/zenodo.25540890)
+  (ver «DOI»).
 - Alcance: Python puro (`int`/`Fraction`), cero `float`, cero red, cero reloj,
   solo stdlib.
 
@@ -47,7 +48,7 @@ racional con filas primitivas y par áureo 600/120 en `Z[phi]`.
 - `ACTA_PRIORIDAD.md` — autoría, fechas, commits y sellos SHA-256.
 - `POSIBILIDADES_APLICACIONES.md` — aplicaciones candidatas y texto corto de
   difusión (exploratorio, `NO_MEDIDO`).
-- `PUBLICACION_v1.0.0.md` — registro de esta extracción y publicación.
+- `PUBLICACION_v1.0.0.md` — registro de la extracción, publicación y DOI.
 - `SHA256SUMS.txt` — manifiesto SHA-256 de los archivos publicados.
 
 ## Verificación
@@ -78,11 +79,14 @@ y reutilizar.
 
 ## DOI
 
-La release `v1.0.0` queda lista para que Zenodo emita el DOI. Pasos:
+- DOI Zenodo (versión `1.0.1`):
+  [10.5281/zenodo.25540890](https://doi.org/10.5281/zenodo.25540890).
+- DOI de concepto (todas las versiones):
+  [10.5281/zenodo.25540889](https://doi.org/10.5281/zenodo.25540889).
+- Registro Zenodo: <https://zenodo.org/records/25540890>.
+- Release GitHub: <https://github.com/alexisromtz-lab/cruce_puentes/releases/tag/v1.0.1>.
 
-1. Entrar en zenodo.org con la cuenta del autor y conectar GitHub.
-2. Activar el repositorio `alexisromtz-lab/cruce_puentes`.
-3. Publicar una release nueva (`v1.0.1`) o republicar tras activar la
-   integración; Zenodo archiva el depósito y añade el DOI.
-
-El DOI se añadirá aquí y en `CITATION.cff` cuando esté emitido.
+El registro archiva los 93 archivos de la release `v1.0.1` (los 79 archivos
+sellados de `scratchpad/cruce_puentes/` más los archivos de publicación) y se
+enlaza con el repositorio padre y con el DOI del corpus principal
+`10.5281/zenodo.24601553`.

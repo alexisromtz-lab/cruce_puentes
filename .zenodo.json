@@ -1,6 +1,6 @@
 {
   "title": "cruce_puentes: perfiles de Smith, rigidez 4D exacta y par áureo 600/120 en Z[phi]",
-  "description": "<p>Línea autónoma de investigación exacta sobre el anillo de perfiles de Smith <code>Z_M(t)</code> de matrices enteras y su aplicación a la rigidez de los cuatro 4-politopos racionales y al par áureo 600/120 en <code>Z[phi]</code>.</p><p>La truncación racional con filas primitivas conserva la forma normal de Smith y la profundidad 2-ádica en cinco cortes racionales (24-celda truncada: <code>1^73,2^17,4^10,8^2</code>), mientras que la matriz cruda no la conserva. La 24-celda truncada tiene <code>s = 6</code> y <code>dof = 12</code>, refutando <code>s*dof = 0</code> al truncar, mientras <code>index = s - dof</code> se sostiene. Sobre <code>Z[phi]</code>, la 600-celda truncada confirma la ley de truncación de <code>H_SINT_80</code> y la predicción abierta <code>(508, 242, 6)</code>; la 120-celda truncada da <code>(1206, 0, 1196, -1196)</code>. Los rangos mod 11 son <code>470/1200</code> en base y <code>508/1206</code> en truncadas; solo <code>p = 5</code> baja el rango (<code>469/506</code>). Todo usa aritmética exacta (<code>int</code>/<code>Fraction</code>), sin <code>float</code>, sin red ni reloj, con manifiesto SHA-256 y reproducción byte a byte.</p><p>Code: GPL-3.0-or-later (LICENSE). Texts: CC BY 4.0 (LICENSE-CC-BY-4.0.txt).</p>",
+  "description": "<p>Línea autónoma de investigación exacta sobre el anillo de perfiles de Smith <code>Z_M(t)</code> de matrices enteras y su aplicación a la rigidez de los cuatro 4-politopos racionales y al par áureo 600/120 en <code>Z[phi]</code>.</p><p>La truncación racional con filas primitivas conserva la forma normal de Smith y la profundidad 2-ádica en cinco cortes racionales (24-celda truncada: <code>1^73,2^17,4^10,8^2</code>), mientras que la matriz cruda no la conserva. La 24-celda truncada tiene <code>s = 6</code> y <code>dof = 12</code>, refutando <code>s*dof = 0</code> al truncar, mientras <code>index = s - dof</code> se sostiene. Sobre <code>Z[phi]</code>, la 600-celda truncada confirma la ley de truncación de <code>H_SINT_80</code> y la predicción abierta <code>(508, 242, 6)</code>; la 120-celda truncada da <code>(1206, 0, 1196, -1196)</code>. Los rangos mod 11 son <code>470/1200</code> en base y <code>508/1206</code> en truncadas; solo <code>p = 5</code> baja el rango (<code>469/506</code>). Todo usa aritmética exacta (<code>int</code>/<code>Fraction</code>), sin <code>float</code>, sin red ni reloj, con manifiesto SHA-256 y reproducción byte a byte.</p><p>Repositorio: <a href=\"https://github.com/alexisromtz-lab/cruce_puentes\">github.com/alexisromtz-lab/cruce_puentes</a> (release v1.0.1).</p><p>Code: GPL-3.0-or-later (LICENSE). Texts: CC BY 4.0 (LICENSE-CC-BY-4.0.txt).</p>",
   "creators": [
     {
       "name": "Roman, Alexis",
@@ -10,7 +10,7 @@
   "upload_type": "software",
   "license": "other-open",
   "access_right": "open",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2026-12-22",
   "language": "spa",
   "keywords": [
@@ -34,7 +34,13 @@
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/alexisromtz-lab/cruce_puentes/releases/tag/v1.0.1",
+      "relation": "isIdenticalTo",
+      "resource_type": "software",
+      "scheme": "url"
     }
   ],
-  "notes": "Código: GPL-3.0-or-later (LICENSE). Textos: CC BY 4.0 (LICENSE-CC-BY-4.0.txt). Extraído de scratchpad/cruce_puentes/ de sintesis-corpus-b2b (cortes 742c120, c4c5431 y 1562708)."
+  "notes": "Código: GPL-3.0-or-later (LICENSE). Textos: CC BY 4.0 (LICENSE-CC-BY-4.0.txt). Extraído de scratchpad/cruce_puentes/ de sintesis-corpus-b2b (cortes 742c120, c4c5431 y 1562708). Versión 1.0.1: mismo contenido sellado que la release v1.0.0, con el DOI Zenodo añadido."
 }
