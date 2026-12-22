@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "cruce_puentes: perfiles de Smith, rigidez 4D exacta y par áureo 600/120 en Z[phi]"
+abstract: >-
+  Autonomous line of exact research on the Smith profile Z_M(t) of integer
+  matrices, applied to the rigidity of the four rational 4-polytopes and to
+  the golden pair 600/120 over Z[phi]. Rational truncation with primitive rows
+  preserves the Smith normal form and the 2-adic depth across five rational
+  cuts (24-cell truncated: 1^73, 2^17, 4^10, 8^2), while the raw matrix does
+  not. The truncated 24-cell has s = 6 and dof = 12, refuting s * dof = 0
+  under truncation, while index = s - dof holds. Over Z[phi], the truncated
+  600-cell confirms the H_SINT_80 truncation law and the open prediction
+  (508, 242, 6); the truncated 120-cell gives (1206, 0, 1196, -1196). Mod-11
+  ranks are 470/1200 (base) and 508/1206 (truncated); only p = 5 lowers the
+  rank (469/506). All computations use exact arithmetic (int/Fraction), with
+  no float, no network, no clock, and a SHA-256 manifest.
+authors:
+  - family-names: "Roman"
+    given-names: "Alexis"
+    orcid: "https://orcid.org/0009-0001-9116-075X"
+version: 1.0.0
+date-released: "2026-12-22"
+license: GPL-3.0-or-later
+url: "https://github.com/alexisromtz-lab/cruce_puentes"
+keywords:
+  - exact arithmetic
+  - Smith normal form
+  - rigidity
+  - 4-polytopes
+  - golden ratio
+  - truncation
+  - reproducible receipts
+type: software
