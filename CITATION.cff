@@ -1,35 +1,44 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "cruce_puentes: perfiles de Smith, rigidez 4D exacta y par áureo 600/120 en Z[phi]"
+title: "cruce_puentes: perfiles de Smith, truncación de 4-politopos y el par áureo 600/120 en Z[phi]"
 abstract: >-
-  Autonomous line of exact research on the Smith profile Z_M(t) of integer
-  matrices, applied to the rigidity of the four rational 4-polytopes and to
-  the golden pair 600/120 over Z[phi]. Rational truncation with primitive rows
-  preserves the Smith normal form and the 2-adic depth across five rational
-  cuts (24-cell truncated: 1^73, 2^17, 4^10, 8^2), while the raw matrix does
-  not. The truncated 24-cell has s = 6 and dof = 12, refuting s * dof = 0
-  under truncation, while index = s - dof holds. Over Z[phi], the truncated
-  600-cell confirms the H_SINT_80 truncation law and the open prediction
-  (508, 242, 6); the truncated 120-cell gives (1206, 0, 1196, -1196). Mod-11
-  ranks are 470/1200 (base) and 508/1206 (truncated); only p = 5 lowers the
-  rank (469/506). All computations use exact arithmetic (int/Fraction), with
-  no float, no network, no clock, and a SHA-256 manifest.
+  Exact-arithmetic study (pure Python stdlib, no floats) of the Smith profile
+  Z_M(t) = sum_i t^{v_p(s_i)} of integer matrices and its application to the
+  infinitesimal rigidity of 4-polytopes. The release includes: primitive-row
+  truncation (Smith normal form invariant under rational cuts, raw rows not
+  invariant); the golden 600/120 pair in Z[phi] with base ranks 470 and 1200
+  and truncated ranks 508 and 1206; the exact 5-adic part 1^469, pi (base 600)
+  and 1^506, pi, pi (truncated 600), with 1^1200 and 1^1206 for the 120-cell;
+  the exact splitting T = T_base (+) T_VF with two explicit torsion witnesses
+  S = pi*w (30 vertex-figure edges) and S' = pi*w' (57 old edges); the weight
+  line w_o = w_c + w_v and collisions {0: VF, 1: cut, inf: base} in the four
+  rational 4-polytopes for p = 3, 5, 7; and a p = 2 falsifier over F_4
+  (600-cell rank 470 -> 285, 2-primary torsion present). Open items: full SNF
+  over Z[phi] with 2-adic valuations >= 2, geometric reading of the 5-adic
+  drop, and extension of H_D to other truncations or primes.
 authors:
   - family-names: "Roman"
     given-names: "Alexis"
     orcid: "https://orcid.org/0009-0001-9116-075X"
-version: 1.0.1
-date-released: "2026-12-22"
+version: 1.1.0
+date-released: "2026-12-28"
 license: GPL-3.0-or-later
-url: "https://github.com/alexisromtz-lab/cruce_puentes"
 repository-code: "https://github.com/alexisromtz-lab/cruce_puentes"
-doi: 10.5281/zenodo.25540890
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25721713"
+    description: "Version 1.1.0 DOI"
+  - type: doi
+    value: "10.5281/zenodo.25540889"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25540890"
+    description: "Version 1.0.1 DOI"
 keywords:
   - exact arithmetic
   - Smith normal form
-  - rigidity
   - 4-polytopes
-  - golden ratio
-  - truncation
-  - reproducible receipts
+  - infinitesimal rigidity
+  - golden ratio ring
+  - torsion
 type: software

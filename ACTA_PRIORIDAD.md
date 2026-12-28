@@ -64,9 +64,56 @@ python3 -B perfil_truncacion_4d.py
   ellos.
 - No se declara prioridad frente a terceros no consultados; se registra el
   hecho verificable de autoría, fecha y contenido.
-- Estado público: los commits locales de `cruce_puentes` están en `main`
-  por delante de `origin/main` (pendiente de `push`). El corpus principal
-  ya tiene DOI Zenodo `10.5281/zenodo.24601553`; esta línea de
-  `scratchpad` no tiene DOI propio todavía.
-- Acciones externas (push, depósito Zenodo, correos, cambio de licencia a
-  GPL-3.0) no se ejecutan sin decisión explícita del autor.
+- Estado público (actualizado 2026-12-22): la línea se publicó como
+  repositorio autónomo `alexisromtz-lab/cruce_puentes` (release `v1.0.1`
+  con DOI Zenodo `10.5281/zenodo.25540890`, ver «Publicación autónoma» y
+  «DOI Zenodo»). Los commits locales de `cruce_puentes` en `main` del
+  repositorio padre siguen por delante de `origin/main` (sin `push`). El
+  corpus principal mantiene DOI Zenodo `10.5281/zenodo.24601553`.
+- Acciones externas (depósito Zenodo, correos) no se ejecutan sin decisión
+  explícita del autor; la publicación del repo autónomo y el depósito
+  Zenodo se ejecutaron por decisión del autor.
+
+## Publicación autónoma (`v1.0.0`)
+
+- Fecha: 2026-12-22.
+- Repositorio público: `https://github.com/alexisromtz-lab/cruce_puentes`
+  (release `v1.0.0`; commit `main`
+  `3ffcdc579147f19faec4ed8ed8d8a621a9e278d6`; tag anotado
+  `ed68480113a00bcf8fee8a9229c7480e3e6c50c6`).
+- Extracción limpia de esta carpeta sin tocar el corpus principal ni los
+  archivos ajenos de `scratchpad/rama1_familias_caras/`.
+- Licencias de la publicación: código GPL-3.0-or-later (`LICENSE`) y textos
+  CC BY 4.0 (`LICENSE-CC-BY-4.0.txt`). Esta copia en el repositorio padre
+  conserva MIT/CC BY 4.0.
+- Manifiesto del release: 86 entradas, SHA-256
+  `f762af71e4f4af6957295b5f688424f5f2007ac6853a9ce40b80f69a365169dd`,
+  verificado con `shasum -a 256 -c SHA256SUMS.txt`. Los 79 hashes sellados
+  de esta carpeta se conservan sin cambios en el release.
+- DOI: la release `v1.0.0` queda lista para la integración GitHub–Zenodo;
+  el DOI se emitió el 2026-12-22 mediante depósito directo en Zenodo con la
+  cuenta del autor (ver «DOI Zenodo»).
+
+## DOI Zenodo (`v1.0.1`)
+
+- Fecha de publicación: 2026-12-22.
+- DOI de la versión `1.0.1`: `10.5281/zenodo.25540890`
+  (`https://doi.org/10.5281/zenodo.25540890`).
+- DOI de concepto (todas las versiones): `10.5281/zenodo.25540889`
+  (`https://doi.org/10.5281/zenodo.25540889`).
+- Registro Zenodo: `https://zenodo.org/records/25540890` (93 archivos,
+  versión `1.0.1`, licencia `other-open`, código GPL-3.0-or-later y textos
+  CC BY 4.0).
+- Repositorio público: `https://github.com/alexisromtz-lab/cruce_puentes`
+  (release `v1.0.1`; commit `main`
+  `814acbd369d8ac6ecaeccdcaeb5eb9d73427466d`; tag anotado
+  `3e0d87458aa71c4a5ea0abd9e8381e9fa456a077`).
+- Verificación: los 93 archivos del registro coinciden por MD5 con la
+  release `v1.0.1` (93/93); el DOI resuelve por `doi.org`;
+  `SHA256SUMS.txt` del repo tiene 86 entradas y SHA-256
+  `681108c3d6cce976a6821d79b971fbb5d86114c553376503252a3972ee0f00cb`
+  (verificado 86/86 OK).
+- La versión `1.0.1` conserva el contenido sellado de `v1.0.0` y añade el
+  DOI en `README.md`, `CITATION.cff`, `.zenodo.json` y
+  `PUBLICACION_v1.0.0.md`. Los 79 hashes sellados de esta carpeta no
+  cambiaron en el repositorio público.
